@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "473118696688",
+    "project_id": "android-3043d",
+    "storage_bucket": "android-3043d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:473118696688:android:050dff3c160d1e0dac8e35",
+        "android_client_info": {
+          "package_name": "com.app.jetpack"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCHz0YXNtIqMry9B3CR3J-NuH09wl36G6I"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
